@@ -8,26 +8,23 @@ CS大三学生，欢迎一起交流技术。
   <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/OWWZO/OWWZO/output/bomberman-contribution-graph.svg">
 </picture>
 
-## 📊 GitHub Stats
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OWWZO&theme=github_dark">
+    <img alt="GitHub profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OWWZO&theme=github_light">
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-umber.vercel.app/api?username=OWWZO&show_icons=true&theme=github_dark">
-  <img alt="GitHub stats" src="https://github-readme-stats-umber.vercel.app/api?username=OWWZO&show_icons=true&theme=transparent">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,typescript,javascript,kotlin,python,cpp,react,spring&theme=dark">
+    <img alt="Tech stack" src="https://skillicons.dev/icons?i=java,typescript,javascript,kotlin,python,cpp,react,spring&theme=light">
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=OWWZO&theme=dark">
-  <img alt="GitHub streak stats" src="https://github-readme-streak-stats.herokuapp.com/?user=OWWZO&theme=transparent">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-umber.vercel.app/api/top-langs/?username=OWWZO&layout=compact&theme=github_dark">
-  <img alt="Top languages" src="https://github-readme-stats-umber.vercel.app/api/top-langs/?username=OWWZO&layout=compact&theme=transparent">
-</picture>
-
-## 🚀 Featured Project
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&theme=github_dark">
-  <img alt="cute-agent" src="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&theme=transparent">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&theme=github_dark">
+    <img alt="cute-agent" src="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&theme=transparent">
+  </picture>
+</p>
