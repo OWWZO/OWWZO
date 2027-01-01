@@ -22,11 +22,11 @@ Java / Spring AI 后端，React + TypeScript 前端，正在公开迭代中。
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-umber.vercel.app/api?username=OWWZO&show_icons=true&hide_border=true&bg_color=1E3A5F&title_color=A9CBF2&icon_color=6FA8DC&text_color=EAF2FC" />
-    <img height="215" alt="GitHub Stats" src="https://github-readme-stats-umber.vercel.app/api?username=OWWZO&show_icons=true&hide_border=true&bg_color=E1EDFA&title_color=2563A8&icon_color=3E7CB8&text_color=16283F" />
+    <img width="49%" alt="GitHub Stats" src="https://github-readme-stats-umber.vercel.app/api?username=OWWZO&show_icons=true&hide_border=true&bg_color=E1EDFA&title_color=2563A8&icon_color=3E7CB8&text_color=16283F" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/profile/languages-dark.svg" />
-    <img height="215" alt="Most used languages" src="images/profile/languages-light.svg" />
+    <img width="49%" alt="Most used languages" src="images/profile/languages-light.svg" />
   </picture>
 </p>
 
