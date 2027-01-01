@@ -34,13 +34,15 @@ Java / Spring AI 后端，React + TypeScript 前端，正在公开迭代中。
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Java-1E3A5F?style=flat&logo=openjdk&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/Java-E1EDFA?style=flat&logo=openjdk&logoColor=2563A8" alt="Java" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-1E3A5F?style=flat&logo=python&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/Python-E1EDFA?style=flat&logo=python&logoColor=2563A8" alt="Python" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-1E3A5F?style=flat&logo=typescript&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/TypeScript-E1EDFA?style=flat&logo=typescript&logoColor=2563A8" alt="TypeScript" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-1E3A5F?style=flat&logo=javascript&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/JavaScript-E1EDFA?style=flat&logo=javascript&logoColor=2563A8" alt="JavaScript" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Kotlin-1E3A5F?style=flat&logo=kotlin&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/Kotlin-E1EDFA?style=flat&logo=kotlin&logoColor=2563A8" alt="Kotlin" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-1E3A5F?style=flat&logo=python&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/Python-E1EDFA?style=flat&logo=python&logoColor=2563A8" alt="Python" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%2B%2B-1E3A5F?style=flat&logo=cplusplus&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/C%2B%2B-E1EDFA?style=flat&logo=cplusplus&logoColor=2563A8" alt="C++" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React-1E3A5F?style=flat&logo=react&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/React-E1EDFA?style=flat&logo=react&logoColor=2563A8" alt="React" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Spring-1E3A5F?style=flat&logo=spring&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/Spring-E1EDFA?style=flat&logo=spring&logoColor=2563A8" alt="Spring" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MySQL-1E3A5F?style=flat&logo=mysql&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/MySQL-E1EDFA?style=flat&logo=mysql&logoColor=2563A8" alt="MySQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Redis-1E3A5F?style=flat&logo=redis&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/Redis-E1EDFA?style=flat&logo=redis&logoColor=2563A8" alt="Redis" /></picture>
 </p>
 
 ## Contribution activity
