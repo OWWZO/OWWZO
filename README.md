@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/profile/hero-dark.svg" />
-  <img width="832" src="images/profile/hero-light.svg" alt="Hi there, I'm WWZ. Agent 开发" />
+  <source media="(prefers-color-scheme: dark)" srcset="images/profile/hero-blue-dark.svg" />
+  <img width="832" src="images/profile/hero-blue-light.svg" alt="Hi there, I'm WWZ. Agent 开发" />
 </picture>
 
 <p>
@@ -18,8 +18,8 @@ Java / Spring AI 后端，React + TypeScript 前端，正在公开迭代中。
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&description_lines_count=2&theme=github_dark" />
-    <img alt="cute-agent" src="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&description_lines_count=2&theme=transparent" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&description_lines_count=2&v=2&theme=github_dark" />
+    <img alt="cute-agent" src="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&description_lines_count=2&v=2&theme=transparent" />
   </picture>
 </p>
 
