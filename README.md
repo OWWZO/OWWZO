@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/profile/hero-blue-dark.svg" />
-  <img width="832" src="images/profile/hero-blue-light.svg" alt="Hi there, I'm WWZ. Agent 开发" />
+  <source media="(prefers-color-scheme: dark)" srcset="images/profile/hero-blue-v3-dark.svg" />
+  <img width="832" src="images/profile/hero-blue-v3-light.svg" alt="Hi there, I'm WWZ. Agent 开发" />
 </picture>
 
 <p>
-  <a href="https://x.com/chun_wang35417"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/X-1E3A5F?style=flat&logo=x&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/X-E1EDFA?style=flat&logo=x&logoColor=2563A8" alt="X" /></picture></a>
+  <a href="https://x.com/chun_wang35417"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/%E7%8E%8B%E7%BA%AF%E7%BA%AF-1E3A5F?style=flat&logo=x&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/%E7%8E%8B%E7%BA%AF%E7%BA%AF-E1EDFA?style=flat&logo=x&logoColor=2563A8" alt="X" /></picture></a>
   <a href="https://github.com/OWWZO/cute-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/cute--agent-1E3A5F?style=flat&logo=github&logoColor=A9CBF2" /><img height="23" src="https://img.shields.io/badge/cute--agent-E1EDFA?style=flat&logo=github&logoColor=2563A8" alt="cute-agent" /></picture></a>
 </p>
 
@@ -16,12 +16,6 @@
 
 Java / Spring AI 后端，React + TypeScript 前端，正在公开迭代中。
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&description_lines_count=3&v=3&theme=github_dark" />
-    <img alt="cute-agent" src="https://github-readme-stats-umber.vercel.app/api/pin/?username=OWWZO&repo=cute-agent&description_lines_count=3&v=3&theme=transparent" />
-  </picture>
-</p>
 
 ## GitHub at a glance
 
