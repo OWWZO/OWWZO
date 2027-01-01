@@ -14,9 +14,6 @@
 
 它直接操作你自己的浏览器、复用已经登录的账号，拿各平台的数据做选题、拆解和复盘。不用交账号，不用养小号，搜索引擎看不到的推荐流和评论区，它看得到。
 
-Java / Spring AI 后端，React + TypeScript 前端，正在公开迭代中。
-
-
 ## GitHub at a glance
 
 <p align="center">
