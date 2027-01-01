@@ -48,7 +48,7 @@ def render(totals, dark=False):
         bg, ink, sub = "#1E3A5F", "#EAF2FC", "#AEC4DE"
     else:
         bg, ink, sub = "#E1EDFA", "#16283F", "#546E8C"
-    W, H, x0, bw = 495, 240, 25, 445
+    W, H, x0, bw = 495, 210, 25, 445
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
         '<style>.sans{font-family:-apple-system,"Segoe UI","Noto Sans SC",sans-serif}</style>',
@@ -63,13 +63,13 @@ def render(totals, dark=False):
         parts.append(f'<rect x="{x:.1f}" y="54" width="{w:.1f}" height="10" fill="{COLORS.get(lang, "#8b949e")}"/>')
         x += w
     parts.append("</g>")
-    y = 102
+    y = 96
     for lang, size in top:
         pct = size / total * 100
         parts.append(f'<circle cx="{x0 + 5}" cy="{y - 5}" r="5" fill="{COLORS.get(lang, "#8b949e")}"/>')
         parts.append(f'<text x="{x0 + 20}" y="{y}" class="sans" font-size="15" fill="{sub}">{lang}</text>')
         parts.append(f'<text x="{x0 + bw}" y="{y}" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="{ink}">{pct:.2f}%</text>')
-        y += 29
+        y += 26
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
@@ -79,8 +79,8 @@ def main():
     else:
         totals = fetch_bytes()
     os.makedirs(OUT, exist_ok=True)
-    open(os.path.join(OUT, "languages-v2-light.svg"), "w").write(render(totals, False))
-    open(os.path.join(OUT, "languages-v2-dark.svg"), "w").write(render(totals, True))
+    open(os.path.join(OUT, "languages-v3-light.svg"), "w").write(render(totals, False))
+    open(os.path.join(OUT, "languages-v3-dark.svg"), "w").write(render(totals, True))
     print(sorted(totals.items(), key=lambda kv: -kv[1])[:5])
 
 if __name__ == "__main__":
