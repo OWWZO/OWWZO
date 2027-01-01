@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/profile/hero-blue-v3-dark.svg" />
-  <img width="832" src="images/profile/hero-blue-v3-light.svg" alt="Hi there, I'm WWZ. Agent 开发" />
+  <source media="(prefers-color-scheme: dark)" srcset="images/profile/hero-blue-v4-dark.svg" />
+  <img width="832" src="images/profile/hero-blue-v4-light.svg" alt="Hi there, I'm WWZ. Agent developer" />
 </picture>
 
 <p>
