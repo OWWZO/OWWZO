@@ -11,14 +11,14 @@
 <rect x="480" y="46" width="304" height="228" rx="18" fill="#101E30" stroke="#3E608C"/>
 <circle cx="508" cy="67" r="6" fill="#FF5F56"/><circle cx="527" cy="67" r="6" fill="#FFBD2E"/><circle cx="546" cy="67" r="6" fill="#27C93F"/>
 <text x="565" y="72" class="mono" font-size="14" fill="#829EBE">CuteAgent.java</text>
-<text x="501" y="150" class="mono" font-size="13.5"><tspan fill="#7DB8F5">var </tspan><tspan fill="#E2EEFA">agent = CuteAgent.builder()</tspan></text>
-<text x="501" y="171" class="mono" font-size="13.5"><tspan fill="#E2EEFA">    .browser(myBrowser)</tspan></text>
-<text x="501" y="192" class="mono" font-size="13.5"><tspan fill="#E2EEFA">    .tools(social, search)</tspan></text>
-<text x="501" y="213" class="mono" font-size="13.5"><tspan fill="#E2EEFA">    .memory(longTerm)</tspan></text>
-<text x="501" y="234" class="mono" font-size="13.5"><tspan fill="#E2EEFA">    .build();</tspan></text>
-<text x="501" y="255" class="mono" font-size="13.5"></text>
-<text x="501" y="276" class="mono" font-size="13.5"><tspan fill="#E2EEFA">agent.run(</tspan><tspan fill="#FFB7C5">"analyze this post"</tspan><tspan fill="#E2EEFA">);</tspan></text>
-<text x="501" y="297" class="mono" font-size="13.5"><tspan fill="#829EBE">// report, card and file out</tspan></text>
+<text x="501" y="136" class="mono" font-size="12.5"><tspan fill="#7DB8F5">var </tspan><tspan fill="#E2EEFA">agent = CuteAgent.builder()</tspan></text>
+<text x="501" y="154" class="mono" font-size="12.5"><tspan fill="#E2EEFA">    .browser(myBrowser)</tspan></text>
+<text x="501" y="172" class="mono" font-size="12.5"><tspan fill="#E2EEFA">    .tools(social, search)</tspan></text>
+<text x="501" y="190" class="mono" font-size="12.5"><tspan fill="#E2EEFA">    .memory(longTerm)</tspan></text>
+<text x="501" y="208" class="mono" font-size="12.5"><tspan fill="#E2EEFA">    .build();</tspan></text>
+<text x="501" y="226" class="mono" font-size="12.5"></text>
+<text x="501" y="244" class="mono" font-size="12.5"><tspan fill="#E2EEFA">agent.run(</tspan><tspan fill="#FFB7C5">"analyze this post"</tspan><tspan fill="#E2EEFA">);</tspan></text>
+<text x="501" y="262" class="mono" font-size="12.5"><tspan fill="#829EBE">// report, card and file out</tspan></text>
 
 <text x="48" y="66" class="mono" font-size="20" font-weight="700" fill="#A9CBF2">$ whoami</text>
 <text x="48" y="122" class="sans" font-size="46" font-weight="800" fill="#EAF2FC">Hi there,</text>
