@@ -22,8 +22,8 @@
     <img width="49%" alt="GitHub Stats" src="https://github-readme-stats-umber.vercel.app/api?username=OWWZO&show_icons=true&hide_border=true&bg_color=E1EDFA&title_color=2563A8&icon_color=3E7CB8&text_color=16283F" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/profile/languages-dark.svg" />
-    <img width="49%" alt="Most used languages" src="images/profile/languages-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="images/profile/languages-v2-dark.svg" />
+    <img width="49%" alt="Most used languages" src="images/profile/languages-v2-light.svg" />
   </picture>
 </p>
 
